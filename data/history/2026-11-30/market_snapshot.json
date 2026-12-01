@@ -1,0 +1,1138 @@
+{
+ "asof": "2026-11-30T20:28",
+ "version": "2026-11-12.1",
+ "about": "Public market data only (CBOE delayed chains, yfinance, FRED, Finnhub earnings, SEC EDGAR, FINRA). No account or position information.",
+ "sources": {
+  "finra": {
+   "at": "2026-11-12T08:06:33",
+   "status": "ok"
+  },
+  "edgar": {
+   "at": "2026-11-12T08:14:37",
+   "status": "ok"
+  },
+  "cboe": {
+   "at": "2026-11-30T20:25:55",
+   "status": "failed"
+  },
+  "prices": {
+   "at": "2026-11-30T20:26:00",
+   "status": "ok"
+  },
+  "fred": {
+   "at": "2026-11-30T20:26:17",
+   "status": "ok"
+  },
+  "finnhub": {
+   "at": "2026-11-30T20:28:32",
+   "status": "ok"
+  }
+ },
+ "macro": {
+  "BAMLH0A0HYM2": {
+   "label": "High-yield credit spread (OAS)",
+   "date": "2026-11-27",
+   "value": 3.68,
+   "week_ago": 3.76
+  },
+  "CPIAUCSL": {
+   "label": "CPI, all items (index)",
+   "date": "2026-10-01",
+   "value": 337.476,
+   "week_ago": 336.298
+  },
+  "CPILFESL": {
+   "label": "Core CPI (index)",
+   "date": "2026-10-01",
+   "value": 339.9,
+   "week_ago": 338.896
+  },
+  "DFEDTARU": {
+   "label": "Fed funds target, upper",
+   "date": "2026-11-30",
+   "value": 4.0,
+   "week_ago": 4.0
+  },
+  "DFF": {
+   "label": "Effective fed funds rate",
+   "date": "2026-11-27",
+   "value": 3.88,
+   "week_ago": 3.88
+  },
+  "DGS10": {
+   "label": "10-year Treasury yield",
+   "date": "2026-11-27",
+   "value": 4.94,
+   "week_ago": 4.92
+  },
+  "DGS2": {
+   "label": "2-year Treasury yield",
+   "date": "2026-11-27",
+   "value": 4.69,
+   "week_ago": 4.63
+  },
+  "DGS3MO": {
+   "label": "3-month Treasury yield",
+   "date": "2026-11-27",
+   "value": 4.35,
+   "week_ago": 4.32
+  },
+  "DTWEXBGS": {
+   "label": "Trade-weighted dollar index",
+   "date": "2026-11-27",
+   "value": 123.9881,
+   "week_ago": 123.5978
+  },
+  "ICSA": {
+   "label": "Initial jobless claims",
+   "date": "2026-11-21",
+   "value": 189000.0,
+   "week_ago": 202000.0
+  },
+  "NFCI": {
+   "label": "Chicago Fed financial conditions",
+   "date": "2026-11-20",
+   "value": -0.444,
+   "week_ago": -0.45
+  },
+  "PAYEMS": {
+   "label": "Nonfarm payrolls (thousands)",
+   "date": "2026-10-01",
+   "value": 159293.0,
+   "week_ago": 159128.0
+  },
+  "PCEPILFE": {
+   "label": "Core PCE price index",
+   "date": "2026-10-01",
+   "value": 131.312,
+   "week_ago": 130.929
+  },
+  "T10Y2Y": {
+   "label": "10y minus 2y spread",
+   "date": "2026-11-30",
+   "value": 0.19,
+   "week_ago": 0.29
+  },
+  "UNRATE": {
+   "label": "Unemployment rate",
+   "date": "2026-10-01",
+   "value": 4.1,
+   "week_ago": 4.2
+  },
+  "VIXCLS": {
+   "label": "VIX close",
+   "date": "2026-11-27",
+   "value": 23.81,
+   "week_ago": 35.89
+  }
+ },
+ "symbols": {
+  "AAPL": {
+   "price": 355.3,
+   "quote_date": "2026-11-13",
+   "iv30": 21.311,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 343.83,
+   "sma200": 305.28,
+   "hi52": 358.54,
+   "lo52": 246.63,
+   "above_200d": true,
+   "next_earnings": "2027-01-27",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 144791472.0,
+    "days_to_cover": 3.36,
+    "change_pct": 10.03
+   },
+   "insider_net_90d_usd": -94370884.0
+  },
+  "ABBV": {
+   "price": 294.96,
+   "quote_date": "2026-11-13",
+   "iv30": 24.815,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 282.02,
+   "sma200": 244.19,
+   "hi52": 300.28,
+   "lo52": 197.38,
+   "above_200d": true,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 15813441.0,
+    "days_to_cover": 3.32,
+    "change_pct": 1.48
+   }
+  },
+  "ADBE": {
+   "price": 240.9677,
+   "quote_date": "2026-11-13",
+   "iv30": 51.136,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 241.23,
+   "sma200": 245.52,
+   "hi52": 357.53,
+   "lo52": 193.41,
+   "above_200d": false,
+   "next_earnings": "2026-12-09",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 16762913.0,
+    "days_to_cover": 4.18,
+    "change_pct": -6.53
+   },
+   "insider_net_90d_usd": -31344876.0
+  },
+  "AMD": {
+   "price": 521.52,
+   "quote_date": "2026-11-13",
+   "iv30": 66.751,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 543.3,
+   "sma200": 435.12,
+   "hi52": 649.42,
+   "lo52": 190.95,
+   "above_200d": true,
+   "next_earnings": "2027-02-01",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 38603935.0,
+    "days_to_cover": 1.86,
+    "change_pct": 1.28
+   },
+   "insider_net_90d_usd": -55613938.0
+  },
+  "AMZN": {
+   "price": 264.35,
+   "quote_date": "2026-11-13",
+   "iv30": 32.926,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 255.27,
+   "sma200": 246.33,
+   "hi52": 284.02,
+   "lo52": 198.79,
+   "above_200d": true,
+   "next_earnings": "2027-02-03",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 94358323.0,
+    "days_to_cover": 2.0,
+    "change_pct": 0.75
+   },
+   "insider_net_90d_usd": -494970.0
+  },
+  "AVGO": {
+   "price": 340.738,
+   "quote_date": "2026-11-13",
+   "iv30": 58.437,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 339.19,
+   "sma200": 367.12,
+   "hi52": 481.57,
+   "lo52": 291.53,
+   "above_200d": false,
+   "next_earnings": "2026-12-09",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 51943604.0,
+    "days_to_cover": 2.36,
+    "change_pct": -3.11
+   },
+   "insider_net_90d_usd": -250006184.0
+  },
+  "BA": {
+   "price": 170.35,
+   "quote_date": "2026-11-13",
+   "iv30": 30.604,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 180.33,
+   "sma200": 209.62,
+   "hi52": 252.15,
+   "lo52": 155.89,
+   "above_200d": false,
+   "next_earnings": "2027-01-25",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 17569846.0,
+    "days_to_cover": 1.37,
+    "change_pct": 19.95
+   },
+   "insider_net_90d_usd": 1508848.0
+  },
+  "BAC": {
+   "price": 51.02,
+   "quote_date": "2026-11-13",
+   "iv30": 24.156,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 51.69,
+   "sma200": 54.56,
+   "hi52": 64.81,
+   "lo52": 46.72,
+   "above_200d": false,
+   "next_earnings": "2027-01-15",
+   "earnings_hour": "bmo",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 83053262.0,
+    "days_to_cover": 2.23,
+    "change_pct": -6.43
+   }
+  },
+  "CAT": {
+   "price": 596.2804,
+   "quote_date": "2026-11-13",
+   "iv30": 41.099,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 690.37,
+   "sma200": 799.17,
+   "hi52": 1064.9,
+   "lo52": 510.45,
+   "above_200d": false,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "bmo",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 8186379.0,
+    "days_to_cover": 2.36,
+    "change_pct": 8.38
+   },
+   "insider_net_90d_usd": 620390.0
+  },
+  "COST": {
+   "price": 1105.0,
+   "quote_date": "2026-11-13",
+   "iv30": 24.476,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 1005.75,
+   "sma200": 981.53,
+   "hi52": 1113.74,
+   "lo52": 850.0,
+   "above_200d": true,
+   "next_earnings": "2026-12-10",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 7891668.0,
+    "days_to_cover": 3.55,
+    "change_pct": 3.83
+   },
+   "insider_net_90d_usd": -1054026.0
+  },
+  "CRM": {
+   "price": 217.0,
+   "quote_date": "2026-11-13",
+   "iv30": 54.804,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 224.11,
+   "sma200": 197.85,
+   "hi52": 266.23,
+   "lo52": 150.12,
+   "above_200d": true,
+   "next_earnings": "2026-12-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 26242468.0,
+    "days_to_cover": 3.61,
+    "change_pct": -6.06
+   },
+   "insider_net_90d_usd": -173295.0
+  },
+  "CVX": {
+   "price": 220.03,
+   "quote_date": "2026-11-13",
+   "iv30": 26.036,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 215.14,
+   "sma200": 197.3,
+   "hi52": 235.52,
+   "lo52": 146.75,
+   "above_200d": true,
+   "next_earnings": "2027-01-28",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 26190072.0,
+    "days_to_cover": 3.37,
+    "change_pct": 2.07
+   },
+   "insider_net_90d_usd": -15404518.0
+  },
+  "DE": {
+   "price": 673.54,
+   "quote_date": "2026-11-13",
+   "iv30": 40.547,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 659.86,
+   "sma200": 616.05,
+   "hi52": 709.48,
+   "lo52": 462.86,
+   "above_200d": true,
+   "next_earnings": "2027-02-17",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 5268777.0,
+    "days_to_cover": 5.6,
+    "change_pct": 0.88
+   }
+  },
+  "DIS": {
+   "price": 118.57,
+   "quote_date": "2026-11-13",
+   "iv30": 32.561,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 112.47,
+   "sma200": 104.51,
+   "hi52": 128.59,
+   "lo52": 92.42,
+   "above_200d": true,
+   "next_earnings": "2027-02-01",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 21133406.0,
+    "days_to_cover": 3.04,
+    "change_pct": 3.68
+   },
+   "insider_net_90d_usd": -3995516.0
+  },
+  "GE": {
+   "price": 331.81,
+   "quote_date": "2026-11-13",
+   "iv30": 33.375,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 314.97,
+   "sma200": 324.39,
+   "hi52": 381.22,
+   "lo52": 273.25,
+   "above_200d": true,
+   "next_earnings": "2027-01-20",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 12846642.0,
+    "days_to_cover": 2.05,
+    "change_pct": 11.96
+   },
+   "insider_net_90d_usd": -4920327.0
+  },
+  "GOOGL": {
+   "price": 294.1,
+   "quote_date": "2026-11-13",
+   "iv30": 32.337,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 315.71,
+   "sma200": 336.07,
+   "hi52": 402.62,
+   "lo52": 265.29,
+   "above_200d": false,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 87622276.0,
+    "days_to_cover": 2.12,
+    "change_pct": 11.71
+   },
+   "insider_net_90d_usd": -51545.0
+  },
+  "GS": {
+   "price": 913.0,
+   "quote_date": "2026-11-13",
+   "iv30": 32.153,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 889.99,
+   "sma200": 951.07,
+   "hi52": 1152.07,
+   "lo52": 782.21,
+   "above_200d": false,
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 6320751.0,
+    "days_to_cover": 3.05,
+    "change_pct": -8.96
+   },
+   "insider_net_90d_usd": -11380562.0
+  },
+  "HD": {
+   "price": 347.48,
+   "quote_date": "2026-11-13",
+   "iv30": 31.102,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 320.1,
+   "sma200": 330.88,
+   "hi52": 391.05,
+   "lo52": 281.15,
+   "above_200d": true,
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 11602039.0,
+    "days_to_cover": 2.82,
+    "change_pct": -5.08
+   },
+   "insider_net_90d_usd": -206516.0
+  },
+  "IWM": {
+   "price": 277.54,
+   "quote_date": "2026-11-13",
+   "iv30": 18.594,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 276.72,
+   "sma200": 279.7,
+   "hi52": 305.09,
+   "lo52": 239.61,
+   "above_200d": false,
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 78438716.0,
+    "days_to_cover": 3.59,
+    "change_pct": -8.32
+   }
+  },
+  "JPM": {
+   "price": 344.79,
+   "quote_date": "2026-11-13",
+   "iv30": 21.49,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 334.26,
+   "sma200": 325.29,
+   "hi52": 365.18,
+   "lo52": 282.84,
+   "above_200d": true,
+   "next_earnings": "2027-01-14",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 23729547.0,
+    "days_to_cover": 3.83,
+    "change_pct": -7.3
+   },
+   "insider_net_90d_usd": -882027.0
+  },
+  "KO": {
+   "price": 99.3665,
+   "quote_date": "2026-11-13",
+   "iv30": 19.391,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 92.65,
+   "sma200": 84.35,
+   "hi52": 99.48,
+   "lo52": 67.54,
+   "above_200d": true,
+   "next_earnings": "2027-02-08",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 47240965.0,
+    "days_to_cover": 2.7,
+    "change_pct": -4.73
+   },
+   "insider_net_90d_usd": -8379457.0
+  },
+  "LLY": {
+   "price": 1437.8428,
+   "quote_date": "2026-11-13",
+   "iv30": 31.646,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 1291.59,
+   "sma200": 1126.75,
+   "hi52": 1443.5,
+   "lo52": 851.21,
+   "above_200d": true,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "bmo",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 7213927.0,
+    "days_to_cover": 2.66,
+    "change_pct": 3.64
+   },
+   "insider_net_90d_usd": -7012600.0
+  },
+  "MCD": {
+   "price": 272.22,
+   "quote_date": "2026-11-13",
+   "iv30": 20.715,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 255.16,
+   "sma200": 279.13,
+   "hi52": 341.06,
+   "lo52": 230.88,
+   "above_200d": false,
+   "next_earnings": "2027-02-09",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 11654270.0,
+    "days_to_cover": 2.33,
+    "change_pct": -13.5
+   }
+  },
+  "META": {
+   "price": 637.5,
+   "quote_date": "2026-11-13",
+   "iv30": 39.039,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 670.7,
+   "sma200": 627.25,
+   "hi52": 777.59,
+   "lo52": 525.72,
+   "above_200d": true,
+   "next_earnings": "2027-01-26",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 75483549.0,
+    "days_to_cover": 2.71,
+    "change_pct": 165.62
+   },
+   "insider_net_90d_usd": -87539105.0
+  },
+  "MRK": {
+   "price": 147.9554,
+   "quote_date": "2026-11-13",
+   "iv30": 28.494,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 144.74,
+   "sma200": 129.75,
+   "hi52": 156.45,
+   "lo52": 96.89,
+   "above_200d": true,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 26604245.0,
+    "days_to_cover": 2.36,
+    "change_pct": -0.82
+   }
+  },
+  "MSFT": {
+   "price": 522.462,
+   "quote_date": "2026-11-13",
+   "iv30": 27.014,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 519.32,
+   "sma200": 445.75,
+   "hi52": 555.8,
+   "lo52": 352.83,
+   "above_200d": true,
+   "next_earnings": "2027-01-26",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 60941334.0,
+    "days_to_cover": 2.73,
+    "change_pct": -7.21
+   },
+   "insider_net_90d_usd": -28725781.0
+  },
+  "MU": {
+   "price": 762.5167,
+   "quote_date": "2026-11-13",
+   "iv30": 68.059,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 882.36,
+   "sma200": 779.04,
+   "hi52": 1213.56,
+   "lo52": 225.52,
+   "above_200d": false,
+   "next_earnings": "2026-12-15",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 23385015.0,
+    "days_to_cover": 1.0,
+    "change_pct": 3.78
+   },
+   "insider_net_90d_usd": -28829001.0
+  },
+  "NFLX": {
+   "price": 61.9746,
+   "quote_date": "2026-11-13",
+   "iv30": 33.707,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 65.75,
+   "sma200": 79.43,
+   "hi52": 109.35,
+   "lo52": 56.73,
+   "above_200d": false,
+   "next_earnings": "2027-01-18",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 91633145.0,
+    "days_to_cover": 1.75,
+    "change_pct": 6.5
+   },
+   "insider_net_90d_usd": -5843554.0
+  },
+  "NKE": {
+   "price": 37.9,
+   "quote_date": "2026-11-13",
+   "iv30": 43.004,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 36.67,
+   "sma200": 43.45,
+   "hi52": 67.78,
+   "lo52": 32.92,
+   "above_200d": false,
+   "next_earnings": "2026-12-16",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 92915888.0,
+    "days_to_cover": 4.08,
+    "change_pct": -10.39
+   },
+   "insider_net_90d_usd": -371239.0
+  },
+  "NVDA": {
+   "price": 161.01,
+   "quote_date": "2026-11-13",
+   "iv30": 59.31,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 200.88,
+   "sma200": 202.5,
+   "hi52": 239.24,
+   "lo52": 125.53,
+   "above_200d": false,
+   "next_earnings": "2027-02-23",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 279579505.0,
+    "days_to_cover": 2.8,
+    "change_pct": -7.31
+   },
+   "insider_net_90d_usd": -618100248.0
+  },
+  "ORCL": {
+   "price": 123.503,
+   "quote_date": "2026-11-13",
+   "iv30": 63.56,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 128.5,
+   "sma200": 151.96,
+   "hi52": 248.15,
+   "lo52": 101.19,
+   "above_200d": false,
+   "next_earnings": "2026-12-14",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 46405138.0,
+    "days_to_cover": 1.34,
+    "change_pct": -2.35
+   },
+   "insider_net_90d_usd": -1858323.0
+  },
+  "OXY": {
+   "price": 58.81,
+   "quote_date": "2026-11-13",
+   "iv30": 30.857,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 58.5,
+   "sma200": 57.2,
+   "hi52": 66.24,
+   "lo52": 38.92,
+   "above_200d": true,
+   "next_earnings": "2027-02-15",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 26955073.0,
+    "days_to_cover": 3.16,
+    "change_pct": 10.62
+   }
+  },
+  "PEP": {
+   "price": 145.0682,
+   "quote_date": "2026-11-13",
+   "iv30": 22.599,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 135.0,
+   "sma200": 144.64,
+   "hi52": 170.49,
+   "lo52": 123.73,
+   "above_200d": true,
+   "next_earnings": "2027-02-01",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 27779596.0,
+    "days_to_cover": 3.0,
+    "change_pct": 1.07
+   },
+   "insider_net_90d_usd": 13850277.0
+  },
+  "PFE": {
+   "price": 28.91,
+   "quote_date": "2026-11-13",
+   "iv30": 24.377,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 28.89,
+   "sma200": 27.05,
+   "hi52": 30.79,
+   "lo52": 23.67,
+   "above_200d": true,
+   "next_earnings": "2027-02-01",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 134422620.0,
+    "days_to_cover": 4.58,
+    "change_pct": -2.46
+   }
+  },
+  "PLTR": {
+   "price": 165.09,
+   "quote_date": "2026-11-13",
+   "iv30": 50.191,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 182.27,
+   "sma200": 154.68,
+   "hi52": 209.05,
+   "lo52": 107.27,
+   "above_200d": true,
+   "next_earnings": "2027-02-01",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 55905800.0,
+    "days_to_cover": 2.6,
+    "change_pct": -0.33
+   },
+   "insider_net_90d_usd": -8095111.0
+  },
+  "PYPL": {
+   "price": 59.2,
+   "quote_date": "2026-11-13",
+   "iv30": 28.3,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 56.38,
+   "sma200": 50.85,
+   "hi52": 62.9,
+   "lo52": 39.08,
+   "above_200d": true,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 28540225.0,
+    "days_to_cover": 2.25,
+    "change_pct": 4.67
+   },
+   "insider_net_90d_usd": -514719.0
+  },
+  "QCOM": {
+   "price": 170.9,
+   "quote_date": "2026-11-13",
+   "iv30": 49.85,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 175.91,
+   "sma200": 171.32,
+   "hi52": 251.02,
+   "lo52": 124.07,
+   "above_200d": false,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 28923930.0,
+    "days_to_cover": 2.62,
+    "change_pct": -2.97
+   },
+   "insider_net_90d_usd": -5964270.0
+  },
+  "QQQ": {
+   "price": 674.25,
+   "quote_date": "2026-11-13",
+   "iv30": 25.328,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 704.47,
+   "sma200": 683.98,
+   "hi52": 759.66,
+   "lo52": 558.28,
+   "above_200d": false,
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 82794708.0,
+    "days_to_cover": 1.91,
+    "change_pct": 0.97
+   }
+  },
+  "SBUX": {
+   "price": 106.4,
+   "quote_date": "2026-11-13",
+   "iv30": 25.968,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 100.98,
+   "sma200": 101.01,
+   "hi52": 109.95,
+   "lo52": 82.28,
+   "above_200d": true,
+   "next_earnings": "2027-01-26",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 43904229.0,
+    "days_to_cover": 5.41,
+    "change_pct": 0.52
+   },
+   "insider_net_90d_usd": -694874.0
+  },
+  "SCHW": {
+   "price": 92.9,
+   "quote_date": "2026-11-13",
+   "iv30": 24.862,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 94.01,
+   "sma200": 96.54,
+   "hi52": 113.65,
+   "lo52": 85.35,
+   "above_200d": false,
+   "next_earnings": "2027-01-19",
+   "earnings_hour": "bmo",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 18372346.0,
+    "days_to_cover": 2.04,
+    "change_pct": 8.19
+   },
+   "insider_net_90d_usd": -26661107.0
+  },
+  "SPY": {
+   "price": 754.37,
+   "quote_date": "2026-11-13",
+   "iv30": 14.874,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 756.63,
+   "sma200": 733.6,
+   "hi52": 779.09,
+   "lo52": 631.97,
+   "above_200d": true,
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 102769489.0,
+    "days_to_cover": 2.43,
+    "change_pct": 10.51
+   }
+  },
+  "TSLA": {
+   "price": 387.1028,
+   "quote_date": "2026-11-13",
+   "iv30": 45.008,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 378.83,
+   "sma200": 380.99,
+   "hi52": 489.88,
+   "lo52": 298.32,
+   "above_200d": true,
+   "next_earnings": "2027-01-26",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 65956693.0,
+    "days_to_cover": 1.57,
+    "change_pct": -4.89
+   },
+   "insider_net_90d_usd": -938509.0
+  },
+  "UBER": {
+   "price": 69.15,
+   "quote_date": "2026-11-13",
+   "iv30": 31.83,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 68.39,
+   "sma200": 72.22,
+   "hi52": 92.57,
+   "lo52": 63.47,
+   "above_200d": false,
+   "next_earnings": "2027-02-02",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 45282186.0,
+    "days_to_cover": 2.56,
+    "change_pct": -7.23
+   },
+   "insider_net_90d_usd": 13305343.0
+  },
+  "UNH": {
+   "price": 406.6,
+   "quote_date": "2026-11-13",
+   "iv30": 31.324,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 385.58,
+   "sma200": 370.25,
+   "hi52": 436.35,
+   "lo52": 259.02,
+   "above_200d": true,
+   "next_earnings": "2027-01-25",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 13963759.0,
+    "days_to_cover": 2.87,
+    "change_pct": -0.31
+   }
+  },
+  "WMT": {
+   "price": 127.926,
+   "quote_date": "2026-11-13",
+   "iv30": 33.349,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 119.02,
+   "sma200": 119.03,
+   "hi52": 134.2,
+   "lo52": 102.63,
+   "above_200d": true,
+   "next_earnings": "2027-02-18",
+   "earnings_hour": "amc",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 72865860.0,
+    "days_to_cover": 3.75,
+    "change_pct": -3.19
+   },
+   "insider_net_90d_usd": -25545017.0
+  },
+  "XOM": {
+   "price": 170.7,
+   "quote_date": "2026-11-13",
+   "iv30": 27.383,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 3,
+   "sma50": 168.75,
+   "sma200": 157.03,
+   "hi52": 187.25,
+   "lo52": 114.68,
+   "above_200d": true,
+   "next_earnings": "2027-01-28",
+   "earnings_hour": "",
+   "short_interest": {
+    "settlement_date": "2026-10-30",
+    "short_shares": 45487558.0,
+    "days_to_cover": 3.51,
+    "change_pct": 7.55
+   }
+  },
+  "^VIX": {
+   "price": 21.959999084472656,
+   "quote_date": null,
+   "iv30": null,
+   "iv_rank": null,
+   "iv_pctile": null,
+   "iv_obs": 0,
+   "sma50": 19.57,
+   "sma200": 18.84,
+   "hi52": 35.89,
+   "lo52": 13.47,
+   "above_200d": true
+  }
+ },
+ "put_candidates": {
+  "quote_date": "2026-11-13",
+  "rows": 2078
+ }
+}
